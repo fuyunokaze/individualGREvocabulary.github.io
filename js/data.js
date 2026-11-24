@@ -2457,5 +2457,973 @@ const VOCAB = [
       "Unscrupulous journalists sometimes fabricate stories."
     ],
     etymology: "**un-** 来自古英语 *un-*，表示否定；**scrupul-** 来自拉丁语 *scrupulus*，意为“小石子”，原指鞋里的小石子带来的不适，引申为“良心上的不安”（与 *scruple* 同源）；**-ous** 为形容词后缀。本义为“没有良心顾虑的”，即“肆无忌惮的”。 中文释义：adj. 肆无忌惮的；不择手段的；无道德的 · 音标：/ˌʌnˈskɹuːpjʊləs/ · 音频：audio/unscrupulous.mp3"
+  },
+  {
+    word: "accolade",
+    examples: [
+      "The film received accolades from critics around the world.",
+      "She earned accolades for her outstanding performance.",
+      "The award is the highest accolade in the field.",
+      "He accepted the accolade with humility.",
+      "The book has won numerous accolades since its release."
+    ],
+    etymology: "**ac-** 来自拉丁语 *ad-*，意为“到、向”，在 *c* 前变为 *ac-*；**col-** 来自拉丁语 *collum*，意为“脖子”。本义为“搂住脖子”的动作，中世纪骑士授衔时领主会搂住受封者的脖子，后引申为“授予荣誉、赞扬”。 中文释义：n. 荣誉；赞扬；嘉奖 · 音标：/ˈæk.əˌleɪd/ · 音频：audio/accolade.mp3"
+  },
+  {
+    word: "admonish",
+    examples: [
+      "The teacher admonished the students for being late.",
+      "He was admonished to drive more carefully.",
+      "She admonished him not to make the same mistake again.",
+      "The judge admonished the lawyer for his outburst.",
+      "My mother often admonished me to be patient."
+    ],
+    etymology: "**ad-** 来自拉丁语 *ad-*，意为“到、向”；**mon-** 来自拉丁语 *monere*，意为“警告、提醒”（与 *monitor*、*monument* 同源）；**-ish** 为动词后缀。本义为“向某人发出警告”，即“告诫、责备”。 中文释义：v. 告诫；责备；警告 · 音标：/ədˈmɒn.ɪʃ/ · 音频：audio/admonish.mp3"
+  },
+  {
+    word: "antithetical",
+    examples: [
+      "His actions are antithetical to the values he claims to hold.",
+      "The two ideas are completely antithetical to each other.",
+      "Such behavior is antithetical to the spirit of the team.",
+      "Her approach is antithetical to everything we stand for.",
+      "War is antithetical to the goal of lasting peace."
+    ],
+    etymology: "**anti-** 来自希腊语 *anti*，意为“反对、相反”；**thet-** 来自希腊语 *tithenai*，意为“放置”（与 *thesis*、*hypothesis* 同源）；**-ical** 为形容词后缀。本义为“被放在对立面的”，即“截然相反的”。 中文释义：adj. 截然对立的；完全相反的 · 音标：/ˌæntɪˈθɛtɪkəl/ · 音频：audio/antithetical.mp3"
+  },
+  {
+    word: "arbitrary",
+    examples: [
+      "The decision seemed arbitrary and unfair.",
+      "The rules are arbitrary and have no clear reason.",
+      "He was criticized for making arbitrary judgments.",
+      "The choice of color was entirely arbitrary.",
+      "Arbitrary arrests without cause are illegal."
+    ],
+    etymology: "**arbitr-** 来自拉丁语 *arbiter*，意为“仲裁者、裁判”，原指“见证人、判断者”（*ad-* 到 + *baetere* 去）；**-ary** 为形容词后缀。本义为“由仲裁者按个人意愿裁定的”，引申为“任意的、专断的”。 中文释义：adj. 任意的；武断的；专横的 · 音标：/ˈɑː.bɪ.tɹə.ɹi/ · 音频：audio/arbitrary.mp3"
+  },
+  {
+    word: "arcane",
+    examples: [
+      "The professor's lecture was full of arcane references.",
+      "He has a deep knowledge of arcane legal procedures.",
+      "The ritual involves arcane symbols and gestures.",
+      "She studied the arcane art of alchemy.",
+      "The software's arcane settings confuse most users."
+    ],
+    etymology: "**arcan-** 来自拉丁语 *arcanus*，意为“秘密的、封闭的”，源自 *arca*（箱子、柜子，与 *ark* 方舟同源）。本义为“藏在箱子里的”，引申为“神秘的、深奥的”。 中文释义：adj. 神秘的；深奥的；晦涩的 · 音标：/ɑɹˈkeɪn/ · 音频：audio/arcane.mp3"
+  },
+  {
+    word: "austere",
+    examples: [
+      "The monk lived an austere life of prayer and fasting.",
+      "The room was clean but austere, with no decoration.",
+      "He adopted an austere diet of bread and water.",
+      "Her austere manner made her seem unapproachable.",
+      "The building's austere design reflected its practical purpose."
+    ],
+    etymology: "**auster-** 来自希腊语 *austeros*，意为“严酷的、干燥的”，源自 *auein*（使干燥）。本义为“干燥的、严酷的”，引申为“朴素的、严格的、苦行的”。 中文释义：adj. 朴素的；严格的；苦行的 · 音标：/ɒˈstɪə(ɹ)/ · 音频：audio/austere.mp3"
+  },
+  {
+    word: "brazen",
+    examples: [
+      "He made a brazen attempt to cheat on the exam.",
+      "She gave a brazen lie in front of everyone.",
+      "The thief was brazen enough to steal in broad daylight.",
+      "His brazen disregard for the rules angered the board.",
+      "The company made a brazen claim that the product was safe."
+    ],
+    etymology: "**braz-** 来自古英语 *bræs*，意为“黄铜”（与 *brass* 同源）；**-en** 为形容词后缀，表示“由……制成的”。本义为“黄铜制的、闪亮的”，古时黄铜质地坚硬、光亮，后引申为“厚颜无耻的、放肆的”。 中文释义：adj. 厚颜无耻的；明目张胆的 · 音标：/ˈbɹeɪ̯zən/ · 音频：audio/brazen.mp3"
+  },
+  {
+    word: "circumscribe",
+    examples: [
+      "The powers of the committee are strictly circumscribed.",
+      "Her freedom was circumscribed by family obligations.",
+      "The new law circumscribes the use of public spaces.",
+      "The illness circumscribed his activities for months.",
+      "The role of the advisor is circumscribed in the contract."
+    ],
+    etymology: "**circum-** 来自拉丁语 *circum*，意为“环绕、在周围”；**scrib-** 来自拉丁语 *scribere*，意为“写、画”（与 *scribe*、*script* 同源）。本义为“在周围画线”，引申为“限制、限定范围”。 中文释义：v. 限制；限定；在……周围画线 · 音标：/ˈsɜː.kəm.skɹaɪb/ · 音频：audio/circumscribe.mp3"
+  },
+  {
+    word: "constituent",
+    examples: [
+      "The senator met with her constituents to hear their concerns.",
+      "Hydrogen and oxygen are the constituents of water.",
+      "The constituent parts of the engine must be assembled carefully.",
+      "Each constituent group had its own representative.",
+      "The constitution defines the constituent powers of the states."
+    ],
+    etymology: "**con-** 来自拉丁语 *com-*，意为“一起”；**stitu-** 来自拉丁语 *statuere*，意为“放置、设立”（与 *statute*、*constitute* 同源）；**-ent** 为名词和形容词后缀。本义为“共同设立某物的成分或人”，引申为“组成部分、选民”。 中文释义：n. 组成部分；选民 adj. 构成的 · 音标：/kənˈstɪtjuənt/ · 音频：audio/constituent.mp3"
+  },
+  {
+    word: "dilettante",
+    examples: [
+      "He was a dilettante who dabbled in painting but never committed.",
+      "The criticism came from a dilettante rather than a real expert.",
+      "She was dismissed as a dilettante by the professional musicians.",
+      "His dilettante approach to science lacked rigor.",
+      "The magazine is written for dilettantes, not specialists."
+    ],
+    etymology: "**dilett-** 来自意大利语 *dilettare*，意为“使愉悦、享受”（最终源自拉丁语 *delectare*，与 *delectable* 同源）；**-ante** 为表示“人”的后缀。本义为“以艺术为乐、出于爱好而涉猎的人”，后带贬义，指“浅尝辄止的业余爱好者”。 中文释义：n. 浅尝辄止的业余爱好者；半吊子 · 音标：/dɪlɪˈtænti/ · 音频：audio/dilettante.mp3"
+  },
+  {
+    word: "foment",
+    examples: [
+      "The rebels tried to foment unrest in the capital.",
+      "His speeches fomented anger among the workers.",
+      "The article was accused of fomenting hatred.",
+      "They were arrested for fomenting rebellion.",
+      "Economic hardship can foment social instability."
+    ],
+    etymology: "**foment** 来自拉丁语 *fomentum*，意为“热敷、温水”，源自 *fovere*（加热、温暖，与 *fever* 同源）。本义为“用热敷治疗”，引申为“煽动、助长（情绪或动乱）”。 中文释义：v. 煽动；助长；激起（动乱） · 音标：/fəʊˈmɛnt/ · 音频：audio/foment.mp3"
+  },
+  {
+    word: "gauche",
+    examples: [
+      "His gauche remarks embarrassed the host.",
+      "She felt gauche and out of place at the formal dinner.",
+      "It was gauche of him to mention money at the table.",
+      "His gauche manners betrayed his nervousness.",
+      "The gauche attempt at humor fell flat."
+    ],
+    etymology: "**gauche** 来自法语 *gauche*，意为“左边的、歪的”，其更早的日耳曼语源头与“歪斜、不直”有关。在法语中“左”常与“笨拙、不吉利”相联系，本义为“歪斜的”，引申为“笨拙的、不善交际的”。 中文释义：adj. 笨拙的；不善交际的；不得体的 · 音标：/ɡəʊʃ/ · 音频：audio/gauche.mp3"
+  },
+  {
+    word: "haphazard",
+    examples: [
+      "The books were piled in a haphazard manner on the floor.",
+      "His haphazard approach to studying led to poor results.",
+      "The filing system was haphazard and inefficient.",
+      "They made a haphazard attempt to repair the roof.",
+      "The town grew in a haphazard way without planning."
+    ],
+    etymology: "**hap-** 来自古诺尔斯语 *happ*，意为“机会、运气”（与 *happy*、*happen* 同源）；**hazard** 来自古法语 *hasard*，意为“骰子游戏、风险”。本义为“靠运气和掷骰子决定的”，即“随意的、杂乱的”。 中文释义：adj. 随意的；杂乱的；无计划的 · 音标：/(ˌ)hæpˈhæz.əd/ · 音频：audio/haphazard.mp3"
+  },
+  {
+    word: "hegemony",
+    examples: [
+      "The empire maintained hegemony over the region for centuries.",
+      "The company's hegemony in the market was challenged by new rivals.",
+      "Cultural hegemony can be as powerful as military force.",
+      "The two powers struggled for hegemony in the region.",
+      "The end of colonial hegemony changed the world order."
+    ],
+    etymology: "**hegem-** 来自希腊语 *hēgemonia*，意为“领导、统治”，源自 *hēgemōn*（领导者，与 *hegemon* 同源）；**-y** 为名词后缀。本义为“领导者的地位”，引申为“霸权、支配地位”。 中文释义：n. 霸权；支配地位；领导权 · 音标：/hɪˈɡɛ.mə.ni/ · 音频：audio/hegemony.mp3"
+  },
+  {
+    word: "inimical",
+    examples: [
+      "The new regulations are inimical to small businesses.",
+      "His habits were inimical to good health.",
+      "The policy was inimical to the interests of the workers.",
+      "A hostile environment is inimical to creativity.",
+      "Such harsh measures are inimical to the spirit of democracy."
+    ],
+    etymology: "**in-** 来自拉丁语 *in-*，表示否定；**imic-** 来自拉丁语 *inimicus*，意为“敌人”（*in-* 不 + *amicus* 朋友，与 *amiable*、*enemy* 同源）；**-al** 为形容词后缀。本义为“像敌人一样的”，引申为“有害的、敌对的”。 中文释义：adj. 有害的；敌对的；不利的 · 音标：/ɪˈnɪ.mɪ.kəl/ · 音频：audio/inimical.mp3"
+  },
+  {
+    word: "inscrutable",
+    examples: [
+      "His inscrutable expression gave nothing away.",
+      "The motives behind her decision remain inscrutable.",
+      "The statue had an inscrutable smile.",
+      "The judge's inscrutable face revealed no opinion.",
+      "The workings of the bureaucracy are inscrutable to outsiders."
+    ],
+    etymology: "**in-** 来自拉丁语 *in-*，表示否定；**scrut-** 来自拉丁语 *scrutari*，意为“仔细检查、搜寻”（与 *scrutiny*、*scrutinize* 同源）；**-able** 为形容词后缀。本义为“无法被仔细看穿的”，即“神秘的、难以理解的”。 中文释义：adj. 高深莫测的；难以理解的；不可捉摸的 · 音标：/ˌɪnˈskɹuːtəbl̩/ · 音频：audio/inscrutable.mp3"
+  },
+  {
+    word: "insolent",
+    examples: [
+      "The insolent waiter talked back to the customer.",
+      "His insolent tone angered the teacher.",
+      "She gave an insolent reply to the judge.",
+      "The insolent child refused to apologize.",
+      "He was fired for his insolent behavior toward his boss."
+    ],
+    etymology: "**in-** 来自拉丁语 *in-*，表示否定；**sol-** 来自拉丁语 *solere*，意为“习惯于”（与 *insolent*、*obsolescent* 同源）。本义为“不寻常的、越出常轨的”，后转为贬义，指“傲慢无礼的、放肆的”。 中文释义：adj. 傲慢的；无礼的；放肆的 · 音标：/ˈɪn.sə.lənt/ · 音频：audio/insolent.mp3"
+  },
+  {
+    word: "intrepid",
+    examples: [
+      "The intrepid explorer crossed the desert alone.",
+      "She was intrepid in the face of danger.",
+      "The intrepid journalist reported from the war zone.",
+      "Their intrepid spirit inspired the whole team.",
+      "An intrepid pilot flew the rescue mission."
+    ],
+    etymology: "**in-** 来自拉丁语 *in-*，表示否定；**trepid-** 来自拉丁语 *trepidus*，意为“惊慌的、颤抖的”（与 *trepidation* 同源）。本义为“不惊慌的”，即“无畏的、勇敢的”。 中文释义：adj. 无畏的；勇敢的；刚毅的 · 音标：/ɪnˈtɹɛpɪd/ · 音频：audio/intrepid.mp3"
+  },
+  {
+    word: "inveterate",
+    examples: [
+      "He is an inveterate liar who cannot be trusted.",
+      "She is an inveterate traveler and has visited over fifty countries.",
+      "His inveterate habit of interrupting annoyed everyone.",
+      "The two men are inveterate enemies.",
+      "An inveterate gambler, he lost everything he owned."
+    ],
+    etymology: "**in-** 来自拉丁语 *in-*，意为“在内、加强”；**veter-** 来自拉丁语 *vetus*（属格 *veteris*），意为“老的、旧的”（与 *veteran* 同源）；**-ate** 为形容词后缀。本义为“长期形成的、根深蒂固的”，引申为“积习难改的、顽固的”。 中文释义：adj. 积习难改的；根深蒂固的；长期的 · 音标：/ɪnˈvɛtəɹɪt/ · 音频：audio/inveterate.mp3"
+  },
+  {
+    word: "irrevocable",
+    examples: [
+      "The decision to close the factory is irrevocable.",
+      "Once signed, the contract is irrevocable.",
+      "His resignation was irrevocable.",
+      "The damage to the environment may be irrevocable.",
+      "She made an irrevocable commitment to the cause."
+    ],
+    etymology: "**ir-** 来自拉丁语 *in-*，表示否定（在 *r* 前变为 *ir-*）；**revoc-** 来自拉丁语 *revocare*，意为“召回、撤回”（*re-* 回 + *vocare* 呼喊，与 *revoke*、*vocation* 同源）；**-able** 为形容词后缀。本义为“不可撤回的”。 中文释义：adj. 不可撤回的；不可改变的；无法取消的 · 音标：/ɪˈɹɛvəkəbəl/ · 音频：audio/irrevocable.mp3"
+  },
+  {
+    word: "lionize",
+    examples: [
+      "The media lionized the young athlete after her victory.",
+      "He was lionized by the literary world after his first novel.",
+      "The city lionized its returning heroes.",
+      "She was lionized at every party she attended.",
+      "The scientist was lionized for her groundbreaking research."
+    ],
+    etymology: "**lion** 来自拉丁语 *leo*，意为“狮子”，常被视为百兽之王、勇敢高贵的象征；**-ize** 为动词后缀。本义为“把某人当作狮子般对待”，引申为“追捧、崇拜（名人）”。 中文释义：v. 追捧；崇拜；把……奉为名人 · 音标：/ˈlaɪənaɪz/ · 音频：audio/lionize.mp3"
+  },
+  {
+    word: "munificent",
+    examples: [
+      "The munificent donor funded the entire hospital wing.",
+      "She was known for her munificent gifts to local charities.",
+      "The munificent grant allowed the project to continue.",
+      "His munificent support saved the museum from closure.",
+      "The king was munificent in rewarding his loyal servants."
+    ],
+    etymology: "**muni-** 来自拉丁语 *munus*（属格 *muneris*），意为“礼物、义务”（与 *municipal*、*remunerate* 同源）；**fic-** 来自拉丁语 *facere*，意为“做、使”；**-ent** 为形容词后缀。本义为“慷慨赠礼的”。 中文释义：adj. 慷慨的；大方的；丰厚的 · 音标：/mjuˈnɪfɪsn̩t/ · 音频：audio/munificent.mp3"
+  },
+  {
+    word: "myriad",
+    examples: [
+      "The night sky was filled with a myriad of stars.",
+      "There are myriad reasons to learn a second language.",
+      "The city offers a myriad of cultural activities.",
+      "A myriad of tiny insects covered the surface of the pond.",
+      "The problem has myriad causes, not just one."
+    ],
+    etymology: "**myriad** 来自希腊语 *myrias*（属格 *myriados*），意为“一万、无数”。在古希腊语中，一万已是极大的数目，故引申为“无数、数不清的”。 中文释义：n. 无数；大量 adj. 无数的；众多的 · 音标：/ˈmɪɹi.æd/ · 音频：audio/myriad.mp3"
+  },
+  {
+    word: "obsequious",
+    examples: [
+      "The obsequious waiter hovered around the wealthy guests.",
+      "His obsequious manner made his colleagues uncomfortable.",
+      "She was surrounded by obsequious admirers.",
+      "The obsequious assistant agreed with everything the boss said.",
+      "An obsequious flatterer is rarely a true friend."
+    ],
+    etymology: "**ob-** 来自拉丁语 *ob-*，意为“朝向、在前”；**sequ-** 来自拉丁语 *sequi*，意为“跟随”（与 *sequence*、*consequence* 同源）；**-ious** 为形容词后缀。本义为“紧跟着的、顺从的”，引申为“谄媚的、奉承的”。 中文释义：adj. 谄媚的；奉承的；卑躬屈膝的 · 音标：/əbˈsiːkwi.əs/ · 音频：audio/obsequious.mp3"
+  },
+  {
+    word: "ostracize",
+    examples: [
+      "The villagers ostracized him after he broke their trust.",
+      "She was ostracized by her classmates for being different.",
+      "The regime ostracized anyone who criticized it.",
+      "He felt ostracized at the party and left early.",
+      "Whistleblowers are often ostracized by their colleagues."
+    ],
+    etymology: "**ostrac-** 来自希腊语 *ostrakon*，意为“陶片、贝壳”。古希腊雅典公民投票时，将他们认为可能威胁民主的人的名字写在陶片上，若超过半数，此人将被放逐十年。本义为“用陶片投票放逐”，引申为“排斥、排挤”。 中文释义：v. 排斥；排挤；放逐 · 音标：/ˈɒstɹəsaɪz/ · 音频：audio/ostracize.mp3"
+  },
+  {
+    word: "pedestrian (dull)",
+    examples: [
+      "The film's plot was pedestrian and predictable.",
+      "His writing style is pedestrian, lacking any flair.",
+      "The lecture was pedestrian and put the audience to sleep.",
+      "The design is pedestrian and looks like every other car.",
+      "Her performance was competent but pedestrian."
+    ],
+    etymology: "**pedestr-** 来自拉丁语 *pedester*，意为“步行的”，源自 *pes*（属格 *pedis*），意为“脚”（与 *pedal*、*pedestrian* 同源）；**-ian** 为形容词后缀。本义为“步行的、徒步的”，引申为“平淡无奇的、乏味的”。 中文释义：adj. 平淡无奇的；乏味的；步行的 · 音标：/pəˈdɛstɹiən/ · 音频：audio/pedestrian__dull_.mp3"
+  },
+  {
+    word: "pernicious",
+    examples: [
+      "The pernicious influence of the gang spread through the school.",
+      "Pernicious rumors damaged her reputation.",
+      "The policy had a pernicious effect on the economy.",
+      "Smoking has a pernicious effect on health.",
+      "The pernicious weed spread across the entire field."
+    ],
+    etymology: "**per-** 来自拉丁语 *per-*，意为“彻底、完全”；**nici-** 来自拉丁语 *necis*，意为“死亡、杀死”（与 *necrosis*、*internecine* 同源）；**-ious** 为形容词后缀。本义为“彻底致命的”，引申为“有害的、恶性的”。 中文释义：adj. 有害的；恶性的；毁灭性的 · 音标：/pəˈnɪʃəs/ · 音频：audio/pernicious.mp3"
+  },
+  {
+    word: "poignant",
+    examples: [
+      "The film's ending was deeply poignant.",
+      "She wrote a poignant letter about her lost childhood.",
+      "The photo captures a poignant moment of farewell.",
+      "His poignant words brought tears to her eyes.",
+      "The abandoned house had a poignant beauty."
+    ],
+    etymology: "**poign-** 来自古法语 *poignant*，意为“刺痛的、尖锐的”，源自拉丁语 *pungere*（刺、扎，与 *pungent*、*puncture* 同源）；**-ant** 为形容词后缀。本义为“刺痛的”，引申为“令人感伤的、辛酸的”。 中文释义：adj. 令人感伤的；辛酸的；深刻的 · 音标：/ˈpɔɪ.njənt/ · 音频：audio/poignant.mp3"
+  },
+  {
+    word: "precipitous",
+    examples: [
+      "The path descended in a precipitous drop.",
+      "The country faced a precipitous decline in exports.",
+      "They climbed a precipitous cliff to reach the summit.",
+      "The stock market took a precipitous fall.",
+      "The precipitous slope made hiking dangerous."
+    ],
+    etymology: "**pre-** 来自拉丁语 *prae-*，意为“在前、向下”；**cipit-** 来自拉丁语 *caput*（属格 *capitis*），意为“头”。本义为“头朝下的、陡峭的”，引申为“急剧的、突然的”。 中文释义：adj. 陡峭的；急剧的；突然的 · 音标：/pɹɪˈsɪpɪtəs/ · 音频：audio/precipitous.mp3"
+  },
+  {
+    word: "prodigious",
+    examples: [
+      "She has a prodigious memory for names and faces.",
+      "The young pianist showed prodigious talent.",
+      "The project required a prodigious amount of work.",
+      "He spent a prodigious amount of money on the collection.",
+      "The dinosaur was a prodigious creature."
+    ],
+    etymology: "**prodig-** 来自拉丁语 *prodigiosus*，意为“预兆的、奇异的”，源自 *prodigium*（预兆、怪物；*pro-* 向前 + *dicere* 说，与 *prodigy* 同源）；**-ious** 为形容词后缀。本义为“预示异常的、奇异的”，引申为“巨大的、惊人的”。 中文释义：adj. 惊人的；巨大的；非凡的 · 音标：/pɹəˈdɪd͡ʒəs/ · 音频：audio/prodigious.mp3"
+  },
+  {
+    word: "prolific",
+    examples: [
+      "She is a prolific writer who publishes two novels a year.",
+      "The region is a prolific producer of wine.",
+      "He was a prolific inventor with over a hundred patents.",
+      "The plant is prolific and spreads quickly.",
+      "The author's prolific output amazed his critics."
+    ],
+    etymology: "**proli-** 来自拉丁语 *proles*，意为“后代、子孙”（*pro-* 向前 + *alere* 养育，与 *proliferate* 同源）；**-fic** 来自拉丁语 *facere*，意为“制造、产生”。本义为“产生大量后代的”，引申为“多产的、丰富的”。 中文释义：adj. 多产的；丰富的； prolific · 音标：/pɹəˈlɪf.ɪk/ · 音频：audio/prolific.mp3"
+  },
+  {
+    word: "propitious",
+    examples: [
+      "The sunny weather was a propitious sign for the outdoor wedding.",
+      "It was not a propitious moment to ask for a favor.",
+      "The company chose a propitious time to launch the product.",
+      "The stars were considered propitious for the voyage.",
+      "A propitious wind carried the ship swiftly to port."
+    ],
+    etymology: "**pro-** 来自拉丁语 *pro-*，意为“向前、朝向”；**piti-** 来自拉丁语 *petere*，意为“寻求、飞向”（与 *petition*、*impetus* 同源）；**-ious** 为形容词后缀。本义为“向前飞、预示吉利的”，即“吉利的、有利的”。 中文释义：adj. 吉利的；有利的；合适的 · 音标：/pɹəˈpɪʃəs/ · 音频：audio/propitious.mp3"
+  },
+  {
+    word: "ravenous",
+    examples: [
+      "After the hike, they were ravenous and ate everything in sight.",
+      "The ravenous wolves hunted in packs.",
+      "He had a ravenous appetite after a day of fasting.",
+      "The children came home ravenous after school.",
+      "She was ravenous for knowledge and read constantly."
+    ],
+    etymology: "**raven-** 来自古法语 *ravineus*，意为“掠夺的、贪婪的”，源自拉丁语 *rapina*（掠夺，与 *rapacious*、*ravage* 同源）；**-ous** 为形容词后缀。本义为“贪婪掠夺的”，引申为“极度饥饿的”。 中文释义：adj. 饥饿的；贪婪的；狼吞虎咽的 · 音标：/ˈɹævənəs/ · 音频：audio/ravenous.mp3"
+  },
+  {
+    word: "rescind",
+    examples: [
+      "The company rescinded the job offer after the background check.",
+      "The government rescinded the unpopular tax.",
+      "The court rescinded the earlier ruling.",
+      "They rescinded the invitation due to the weather.",
+      "The university rescinded his admission after the scandal."
+    ],
+    etymology: "**re-** 来自拉丁语 *re-*，意为“回、向后”；**scind-** 来自拉丁语 *scindere*，意为“切割、撕裂”（与 *scissors*、*rescind* 同源）。本义为“切回去、撤销”，即“废除、取消”。 中文释义：v. 废除；取消；撤销 · 音标：/ɹɪˈsɪnd/ · 音频：audio/rescind.mp3"
+  },
+  {
+    word: "resurgent",
+    examples: [
+      "The resurgent economy boosted consumer confidence.",
+      "A resurgent interest in traditional crafts is evident.",
+      "The team staged a resurgent comeback in the second half.",
+      "The resurgent nationalist movement gained seats in parliament.",
+      "The city experienced a resurgent cultural scene."
+    ],
+    etymology: "**re-** 来自拉丁语 *re-*，意为“再次”；**surg-** 来自拉丁语 *surgere*，意为“升起、起身”（与 *surge*、*insurgent* 同源）；**-ent** 为形容词后缀。本义为“重新升起的”，即“复兴的、再度兴起的”。 中文释义：adj. 复兴的；再度兴起的；复活的 · 音标：/rɪˈsɜː.dʒənt/ · 音频：audio/resurgent.mp3"
+  },
+  {
+    word: "reverent",
+    examples: [
+      "The pilgrims stood in reverent silence before the shrine.",
+      "He spoke in a reverent tone about his mentor.",
+      "The ceremony was conducted in a reverent atmosphere.",
+      "She had a reverent attitude toward nature.",
+      "The children were taught to be reverent in the temple."
+    ],
+    etymology: "**rever-** 来自拉丁语 *revereri*，意为“敬畏、尊敬”（*re-* 加强 + *vereri* 敬畏，与 *reverence* 同源）；**-ent** 为形容词后缀。本义为“充满敬畏的”。 中文释义：adj. 恭敬的；虔诚的；敬畏的 · 音标：/ˈɹɛv.ə.ɹənt/ · 音频：audio/reverent.mp3"
+  },
+  {
+    word: "sanction",
+    examples: [
+      "The government imposed economic sanctions on the country.",
+      "The school sanctioned the use of calculators in exams.",
+      "The move was sanctioned by the board of directors.",
+      "Without official sanction, the project cannot proceed.",
+      "The UN passed a resolution to sanction the regime."
+    ],
+    etymology: "**sanct-** 来自拉丁语 *sanctio*，意为“法令、批准”，源自 *sancire*（使神圣、制定，与 *sacred*、*sanctify* 同源）；**-ion** 为名词后缀。本义为“使神圣的批准”，兼具“批准、认可”和“惩罚措施”两面含义。 中文释义：n./v. 批准；认可；制裁 · 音标：/ˈsæŋkʃən/ · 音频：audio/sanction.mp3"
+  },
+  {
+    word: "scrupulous",
+    examples: [
+      "She is scrupulous about paying her debts on time.",
+      "The accountant was scrupulous in keeping records.",
+      "He was scrupulous in his honesty, never telling even a white lie.",
+      "The investigation was scrupulous and thorough.",
+      "A scrupulous editor checks every fact before publication."
+    ],
+    etymology: "**scrupul-** 来自拉丁语 *scrupulus*，意为“小石子”，原指鞋里的小石子带来的不适，引申为“良心上的不安”（与 *scruple*、*unscrupulous* 同源）；**-ous** 为形容词后缀。本义为“充满良心顾虑的”，即“严谨的、一丝不苟的”。 中文释义：adj. 严谨的；一丝不苟的；有道德原则的 · 音标：/ˈskɹuː.pjə.ləs/ · 音频：audio/scrupulous.mp3"
+  },
+  {
+    word: "sporadic",
+    examples: [
+      "Sporadic fighting continued in the border region.",
+      "She made sporadic attempts to learn the piano.",
+      "The disease appears in sporadic outbreaks.",
+      "His attendance at meetings was sporadic at best.",
+      "Sporadic showers are expected throughout the day."
+    ],
+    etymology: "**sporad-** 来自希腊语 *sporados*，意为“分散的、散落的”，源自 *speirein*（播种、散开，与 *spore*、*sperm* 同源）；**-ic** 为形容词后缀。本义为“像种子一样散落各处的”，引申为“零星的、偶发的”。 中文释义：adj. 零星的；偶发的；分散的 · 音标：/spəˈɹæd.ɪk/ · 音频：audio/sporadic.mp3"
+  },
+  {
+    word: "subversive",
+    examples: [
+      "The government banned the subversive organization.",
+      "His subversive ideas challenged the established order.",
+      "The novel was considered subversive and censored.",
+      "She was accused of subversive activities against the state.",
+      "The film's subversive humor mocked authority."
+    ],
+    etymology: "**sub-** 来自拉丁语 *sub-*，意为“从下面”；**vers-** 来自拉丁语 *vertere*，意为“转、翻转”（与 *reverse*、*convert* 同源）；**-ive** 为形容词后缀。本义为“从下面翻转的”，引申为“颠覆的、破坏性的”。 中文释义：adj. 颠覆性的；破坏性的；煽动叛乱的 · 音标：/səbˈvɝsɪv/ · 音频：audio/subversive.mp3"
+  },
+  {
+    word: "sycophant",
+    examples: [
+      "The king was surrounded by sycophants who told him only what he wanted to hear.",
+      "He was a sycophant who flattered his boss constantly.",
+      "The sycophant's praise was obviously insincere.",
+      "She refused to be a sycophant and spoke her mind.",
+      "The politician's sycophants shielded him from criticism."
+    ],
+    etymology: "**syco-** 来自希腊语 *sykon*，意为“无花果”；**phant-** 来自希腊语 *phainein*，意为“显示、揭露”。*sykophantēs* 原指“揭发无花果走私的人”（古希腊曾禁止无花果出口），后指“靠告密勒索的谄媚者”，最终指“拍马屁的人”。 中文释义：n. 谄媚者；马屁精；奉承者 · 音标：/ˈsɪkəfænt/ · 音频：audio/sycophant.mp3"
+  },
+  {
+    word: "tractable",
+    examples: [
+      "The horse was gentle and tractable, easy for the children to ride.",
+      "The problem is complex but tractable with the right approach.",
+      "She was a tractable student who followed instructions well.",
+      "The government sought a tractable solution to the crisis.",
+      "His tractable nature made him easy to work with."
+    ],
+    etymology: "**tract-** 来自拉丁语 *tractare*，意为“拉、拖、处理”（与 *tractor*、*attract* 同源）；**-able** 为形容词后缀。本义为“可被拉动的、可处理的”，引申为“温顺的、易驾驭的、易于处理的”。 中文释义：adj. 温顺的；易驾驭的；易于处理的 · 音标：/ˈtɹæk.tə.bəl/ · 音频：audio/tractable.mp3"
+  },
+  {
+    word: "vacillate",
+    examples: [
+      "He vacillated between accepting the offer and staying at his current job.",
+      "The government vacillated on the issue for months.",
+      "She vacillated about which dress to buy.",
+      "His mood vacillated between optimism and despair.",
+      "The committee vacillated and failed to make a decision."
+    ],
+    etymology: "**vacill-** 来自拉丁语 *vacillare*，意为“摇晃、摇摆”（与 *vacillation* 同源）；**-ate** 为动词后缀。本义为“前后摇摆”，引申为“犹豫不决、举棋不定”。 中文释义：v. 犹豫；动摇；举棋不定 · 音标：/ˈvæ.sə.leɪt/ · 音频：audio/vacillate.mp3"
+  },
+  {
+    word: "winsome",
+    examples: [
+      "She had a winsome smile that charmed everyone.",
+      "The child's winsome manner won over the strict teacher.",
+      "His winsome personality made him popular at parties.",
+      "The village had a winsome charm that attracted tourists.",
+      "A winsome combination of innocence and wit marked her writing."
+    ],
+    etymology: "**win-** 来自古英语 *wynn*，意为“喜悦、快乐”（与 *winsome*、*win* 的欢乐义同源）；**-some** 为形容词后缀，表示“具有……性质的”。本义为“令人愉悦的、可爱的”。 中文释义：adj. 迷人的；可爱的；讨人喜欢的 · 音标：/ˈwɪn.səm/ · 音频：audio/winsome.mp3"
+  },
+  {
+    word: "anomaly",
+    examples: [
+      "The test result was an anomaly and needed to be repeated.",
+      "The warm winter was an anomaly for this region.",
+      "His sudden silence was an anomaly that worried his friends.",
+      "The data contained several anomalies that required explanation.",
+      "The doctor found an anomaly in the patient's heart rhythm."
+    ],
+    etymology: "**an-** 来自希腊语 *an-*，表示否定；**omal-** 来自希腊语 *homalos*，意为“平坦的、一致的”（源自 *homos*，意为“相同”）；**-y** 为名词后缀。本义为“不一致、不平坦的状态”，引申为“异常、反常事物”。 中文释义：n. 异常；反常事物；不规则 · 音标：/əˈnɒm.ə.lɪ/ · 音频：audio/anomaly.mp3"
+  },
+  {
+    word: "antipathy",
+    examples: [
+      "She felt a deep antipathy toward her new neighbor.",
+      "His antipathy to modern art puzzled his friends.",
+      "The two leaders had a mutual antipathy that blocked cooperation.",
+      "I have an antipathy to cold weather.",
+      "Her antipathy for the job grew stronger every day."
+    ],
+    etymology: "**anti-** 来自希腊语 *anti*，意为“反对、相反”；**path-** 来自希腊语 *pathos*，意为“情感、感受”（与 *sympathy*、*apathy* 同源）；**-y** 为名词后缀。本义为“相反的情感”，即“反感、厌恶”。 中文释义：n. 反感；厌恶；格格不入 · 音标：/ænˈtɪpəθi/ · 音频：audio/antipathy.mp3"
+  },
+  {
+    word: "appease",
+    examples: [
+      "The government tried to appease the protesters with concessions.",
+      "He bought his daughter a toy to appease her anger.",
+      "Nothing could appease the furious crowd.",
+      "The manager appeased the customer with a full refund.",
+      "They hoped to appease the critics by revising the report."
+    ],
+    etymology: "**a-** 来自拉丁语 *ad-*，意为“到、向”，在 *p* 前变为 *a-*；**peas-** 来自拉丁语 *pax*（属格 *pacis*），意为“和平”（与 *peace*、*pacify* 同源）。本义为“使归于和平”，引申为“安抚、平息”。 中文释义：v. 安抚；平息；姑息 · 音标：/əˈpiːz/ · 音频：audio/appease.mp3"
+  },
+  {
+    word: "arduous",
+    examples: [
+      "The climb to the summit was long and arduous.",
+      "She faced an arduous journey across the desert.",
+      "Learning a new language is an arduous task.",
+      "The arduous negotiations lasted for three days.",
+      "He was exhausted after the arduous training."
+    ],
+    etymology: "**ardu-** 来自拉丁语 *arduus*，意为“陡峭的、高的、困难的”（可能与 *ardere* 燃烧有关，形容陡峭难行）；**-ous** 为形容词后缀。本义为“陡峭难攀的”，引申为“艰苦的、费力的”。 中文释义：adj. 艰苦的；费力的；难以完成的 · 音标：/ˈɑː.djʊ.əs/ · 音频：audio/arduous.mp3"
+  },
+  {
+    word: "askance",
+    examples: [
+      "She looked askance at his sudden offer of help.",
+      "The villagers looked askance at the stranger.",
+      "He glanced askance at the questionable contract.",
+      "They looked askance at the new policy.",
+      "The teacher looked askance at the student's excuse."
+    ],
+    etymology: "**askance** 来源不确定，可能来自古法语 *a eschant*（斜向地）或意大利语 *a schiancio*（斜着）。本义为“斜着、侧目地”，引申为“怀疑地、不以为然地”。 中文释义：adv. 怀疑地；斜视地；不以为然地 · 音标：/əˈskæns/ · 音频：audio/askance.mp3"
+  },
+  {
+    word: "bolster",
+    examples: [
+      "The good news bolstered her confidence.",
+      "The government took steps to bolster the economy.",
+      "He used a pillow to bolster his back.",
+      "The evidence bolstered the prosecution's case.",
+      "New allies bolstered the country's defenses."
+    ],
+    etymology: "**bolster** 来自古英语 *bolster*，意为“长枕、垫子”，与 *bole*（树干）有关。本义为“用枕头支撑”，引申为“支持、增强”。 中文释义：v. 支持；增强；支撑 n. 长枕 · 音标：/ˈbɒlstə/ · 音频：audio/bolster.mp3"
+  },
+  {
+    word: "contrition",
+    examples: [
+      "He showed no contrition for his cruel words.",
+      "Her contrition was evident in her tearful apology.",
+      "The criminal expressed contrition before the judge.",
+      "True contrition requires a change of behavior.",
+      "He felt deep contrition for the pain he had caused."
+    ],
+    etymology: "**con-** 来自拉丁语 *com-*，意为“完全、加强”；**trit-** 来自拉丁语 *terere*，意为“磨、擦”（与 *attrition*、*triturate* 同源）；**-ion** 为名词后缀。本义为“被磨碎、被碾碎的状态”，引申为“因悔恨而心碎”，即“悔罪、痛悔”。 中文释义：n. 悔罪；痛悔；懊悔 · 音标：/kənˈtɹɪʃən/ · 音频：audio/contrition.wav"
+  },
+  {
+    word: "craven",
+    examples: [
+      "The craven soldier fled from the battlefield.",
+      "His craven refusal to defend his friend shocked everyone.",
+      "She called him craven for avoiding the confrontation.",
+      "The craven politician changed his position to please voters.",
+      "A craven fear of failure kept him from trying."
+    ],
+    etymology: "**craven** 来自古法语 *cravanté*，意为“被打败的、屈服的”，是 *crever*（破裂、屈服）的过去分词，可能与拉丁语 *crepare*（爆裂）有关。本义为“被打败而屈服的”，引申为“懦弱的、胆小的”。 中文释义：adj. 懦弱的；胆小的；卑怯的 · 音标：/ˈkɹeɪ.vən/ · 音频：audio/craven.mp3"
+  },
+  {
+    word: "deleterious",
+    examples: [
+      "Smoking has a deleterious effect on health.",
+      "The policy had deleterious consequences for the economy.",
+      "Deleterious chemicals were found in the water supply.",
+      "Lack of sleep is deleterious to both body and mind.",
+      "The drug's deleterious side effects were not fully studied."
+    ],
+    etymology: "**delet-** 来自希腊语 *deletērios*，意为“有害的、破坏性的”，源自 *deleisthai*（伤害）。**-ious** 为形容词后缀。本义为“有害的、有毒的”。 中文释义：adj. 有害的；有毒的；造成损害的 · 音标：/ˌdɛl.ɪˈtɪə̯.ɹi.əs/ · 音频：audio/deleterious.mp3"
+  },
+  {
+    word: "dilatory",
+    examples: [
+      "The dilatory response from the agency frustrated the applicants.",
+      "His dilatory habits caused him to miss many deadlines.",
+      "The committee was criticized for its dilatory tactics.",
+      "She was dilatory in replying to emails.",
+      "Dilatory action allowed the problem to grow worse."
+    ],
+    etymology: "**dilat-** 来自拉丁语 *dilatus*，是 *differre*（推迟、延迟）的过去分词（*dis-* 分开 + *ferre* 携带，与 *dilate* 同源）；**-ory** 为形容词后缀。本义为“推迟的”，引申为“拖延的、磨蹭的”。 中文释义：adj. 拖延的；磨蹭的；迟缓的 · 音标：/ˈdɪlət(ə)ɹi/ · 音频：audio/dilatory.mp3"
+  },
+  {
+    word: "dispassionate",
+    examples: [
+      "The judge gave a dispassionate summary of the case.",
+      "A good journalist should remain dispassionate.",
+      "She took a dispassionate look at the evidence.",
+      "His dispassionate analysis helped the team make a decision.",
+      "The report was dispassionate and free from emotion."
+    ],
+    etymology: "**dis-** 来自拉丁语 *dis-*，意为“分开、去除”；**passion-** 来自拉丁语 *passio*，意为“情感、激情”（与 *passion*、*passive* 同源）；**-ate** 为形容词后缀。本义为“去除情感的”，即“冷静的、客观的”。 中文释义：adj. 冷静的；客观的；不带偏见的 · 音标：/dɪsˈpæʃənət/ · 音频：audio/dispassionate.mp3"
+  },
+  {
+    word: "duress",
+    examples: [
+      "He signed the confession under duress.",
+      "The contract was void because it was signed under duress.",
+      "She claimed she had acted under duress.",
+      "No one should be forced to testify under duress.",
+      "The prisoners were held under duress for months."
+    ],
+    etymology: "**dur-** 来自拉丁语 *durus*，意为“硬的、严厉的”（与 *durable*、*obdurate* 同源）；**-ess** 为名词后缀。本义为“严厉的约束、强制”，引申为“胁迫、强制”。 中文释义：n. 胁迫；强制；监禁 · 音标：/djʊˈɹɛs/ · 音频：audio/duress.mp3"
+  },
+  {
+    word: "edifying",
+    examples: [
+      "The lecture was edifying and left the audience inspired.",
+      "He found the book edifying rather than entertaining.",
+      "The documentary offers an edifying look at ancient cultures.",
+      "Her words were edifying and gave him new hope.",
+      "The experience was morally edifying."
+    ],
+    etymology: "**edi-** 来自拉丁语 *aedificare*，意为“建造、建筑”（*aedes* 房屋 + *facere* 做，与 *edifice* 同源）；**-ing** 为形容词后缀。本义为“建造（心灵）的”，引申为“有启发性的、教导性的”。 中文释义：adj. 有启发性的；教导性的；令人受益的 · 音标：/ˈɛd.ɪˌfaɪ.ɪŋ/ · 音频：audio/edifying.mp3"
+  },
+  {
+    word: "efficacious",
+    examples: [
+      "The new drug proved highly efficacious in treating the disease.",
+      "Her efficacious approach solved the problem quickly.",
+      "The vaccine was efficacious in preventing infection.",
+      "He sought an efficacious remedy for his headache.",
+      "The policy was efficacious in reducing unemployment."
+    ],
+    etymology: "**effic-** 来自拉丁语 *efficere*，意为“完成、产生效果”（*ex-* 出 + *facere* 做，与 *effect*、*efficient* 同源）；**-acious** 为形容词后缀，表示“具有……性质的”。本义为“能产生效果的”。 中文释义：adj. 有效的；灵验的 · 音标：/ˌɛf.ɪˈkeɪ.ʃəs/ · 音频：audio/efficacious.mp3"
+  },
+  {
+    word: "elicit",
+    examples: [
+      "The teacher elicited answers from the quiet students.",
+      "His question elicited a long silence.",
+      "The survey was designed to elicit honest opinions.",
+      "She managed to elicit a smile from the child.",
+      "The joke elicited laughter from the audience."
+    ],
+    etymology: "**e-** 来自拉丁语 *ex-*，意为“出、向外”；**lic-** 来自拉丁语 *lacere*，意为“引诱、吸引”（与 *allure*、*delicate* 同源）。本义为“引诱出来、引出”，引申为“引出（回答、反应等）”。 中文释义：v. 引出；诱出；引起 · 音标：/ɪˈlɪsɪt/ · 音频：audio/elicit.mp3"
+  },
+  {
+    word: "erudite",
+    examples: [
+      "The erudite professor could discuss any topic with ease.",
+      "Her erudite commentary impressed the audience.",
+      "He was an erudite scholar of ancient languages.",
+      "The book is erudite but accessible to general readers.",
+      "Her erudite references sometimes confused her students."
+    ],
+    etymology: "**e-** 来自拉丁语 *ex-*，意为“出、向外”；**rud-** 来自拉丁语 *rudis*，意为“粗糙的、未加工的”（与 *rude*、*rudimentary* 同源）；**-ite** 为形容词后缀。本义为“从粗糙状态中出来的”，即“经过教育打磨的”，引申为“博学的”。 中文释义：adj. 博学的；有学问的 · 音标：/ˈɛɹ.ʊ.daɪt/ · 音频：audio/erudite.mp3"
+  },
+  {
+    word: "esoteric",
+    examples: [
+      "The lecture was too esoteric for the general audience.",
+      "He has an esoteric interest in ancient cryptography.",
+      "The sect practiced esoteric rituals known only to initiates.",
+      "Her poetry is esoteric and difficult to interpret.",
+      "The professor's esoteric knowledge impressed his colleagues."
+    ],
+    etymology: "**eso-** 来自希腊语 *esō*，意为“在内、内部”；**ter-** 来自希腊语 *-teros*，为比较级后缀。*esōterikos* 原指毕达哥拉斯学派中“对内的、只传给入门弟子的”教义，与 *exoteric*（对外的）相对。本义为“内部的、圈内的”，引申为“深奥的、只有少数人能懂的”。 中文释义：adj. 深奥的；难懂的；只有内行才懂的 · 音标：/ˌiː.səʊˈtɛɹ.ɪk/ · 音频：audio/esoteric.mp3"
+  },
+  {
+    word: "fastidious",
+    examples: [
+      "She is fastidious about the cleanliness of her kitchen.",
+      "He is a fastidious dresser who never leaves home without ironing his shirt.",
+      "The fastidious editor checked every comma.",
+      "Her fastidious taste in food made dining out difficult.",
+      "He was fastidious in his habits and disliked any disorder."
+    ],
+    etymology: "**fastidi-** 来自拉丁语 *fastidiosus*，意为“挑剔的、傲慢的”，源自 *fastidium*（厌恶、 disdain，可能由 *fastus* 傲慢 + *taedium* 厌倦构成）；**-ous** 为形容词后缀。本义为“过分讲究的、难以取悦的”。 中文释义：adj. 挑剔的；过分讲究的；一丝不苟的 · 音标：/fæsˈtɪdi.əs/ · 音频：audio/fastidious.mp3"
+  },
+  {
+    word: "flux",
+    examples: [
+      "The company is in a state of flux after the merger.",
+      "The market has been in flux all week.",
+      "Her opinions are always in flux.",
+      "The flux of immigrants changed the city's culture.",
+      "The patient's condition was in flux."
+    ],
+    etymology: "**flux** 来自拉丁语 *fluxus*，意为“流动”，是 *fluere*（流动，与 *fluent*、*influence* 同源）的过去分词。本义为“流动、流出”，引申为“不断变化、动荡”。 中文释义：n. 流动；变化；动荡 · 音标：/flʌks/ · 音频：audio/flux.mp3"
+  },
+  {
+    word: "furtive",
+    examples: [
+      "He gave a furtive glance around the room before opening the letter.",
+      "The furtive movements of the thief caught the guard's attention.",
+      "She made a furtive attempt to hide the evidence.",
+      "Their furtive meetings aroused suspicion.",
+      "A furtive smile crossed his face."
+    ],
+    etymology: "**furt-** 来自拉丁语 *furtivus*，意为“偷来的、秘密的”，源自 *furtum*（盗窃，与 *ferret* 的探索义、*furtive* 同源）；**-ive** 为形容词后缀。本义为“像偷东西一样偷偷摸摸的”。 中文释义：adj. 偷偷摸摸的；鬼鬼祟祟的；秘密的 · 音标：/ˈfɜːtɪv/ · 音频：audio/furtive.mp3"
+  },
+  {
+    word: "harried",
+    examples: [
+      "The harried mother tried to calm three crying children.",
+      "He looked harried after a week of overtime.",
+      "The harried employees struggled to meet the deadline.",
+      "She was too harried to notice the mess.",
+      "The harried travelers missed their connecting flight."
+    ],
+    etymology: "**harry** 来自古英语 *hergian*，意为“蹂躏、掠夺”，与 *here*（军队）有关。本义为“被军队劫掠的”，引申为“被不断烦扰的、疲惫不堪的”。 中文释义：adj. 受困扰的；疲惫不堪的；焦急的 · 音标：/ˈhær.id/ · 音频：audio/harried.ogg"
+  },
+  {
+    word: "ignominious",
+    examples: [
+      "The team suffered an ignominious defeat in the final.",
+      "His ignominious exit from the company embarrassed his family.",
+      "The scandal led to his ignominious resignation.",
+      "They faced an ignominious retreat after the failed attack.",
+      "It was an ignominious end to a once-great career."
+    ],
+    etymology: "**ig-** 来自拉丁语 *in-*，表示否定（在 *n* 前变为 *ig-*）；**nomin-** 来自拉丁语 *nomen*（属格 *nominis*），意为“名字、名声”（与 *nominal*、*nominate* 同源）；**-ious** 为形容词后缀。本义为“失去好名声的”，即“可耻的、不光彩的”。 中文释义：adj. 可耻的；不光彩的；丢脸的 · 音标：/ˌɪɡ.nə(ʊ)ˈmɪ.ni.əs/ · 音频：audio/ignominious.mp3"
+  },
+  {
+    word: "impartial",
+    examples: [
+      "A judge must be impartial in all cases.",
+      "The committee sought an impartial observer.",
+      "She gave an impartial assessment of both proposals.",
+      "The report was praised for being impartial.",
+      "He struggled to remain impartial during the argument."
+    ],
+    etymology: "**im-** 来自拉丁语 *in-*，表示否定（在 *p* 前变为 *im-*）；**parti-** 来自拉丁语 *pars*（属格 *partis*），意为“部分、一方”（与 *part*、*partial* 同源）；**-al** 为形容词后缀。本义为“不偏向任何一方的”，即“公正的、不偏不倚的”。 中文释义：adj. 公正的；不偏不倚的；中立的 · 音标：/ɪmˈpɑɹ.ʃəl/ · 音频：audio/impartial.mp3"
+  },
+  {
+    word: "imprudent",
+    examples: [
+      "It was imprudent to spend all his savings on a new car.",
+      "She made an imprudent remark that offended her boss.",
+      "The imprudent investment lost them most of their money.",
+      "He was imprudent enough to lend money to a stranger.",
+      "It would be imprudent to ignore the warning signs."
+    ],
+    etymology: "**im-** 来自拉丁语 *in-*，表示否定（在 *p* 前变为 *im-*）；**prud-** 来自拉丁语 *prudens*，意为“明智的、谨慎的”（*providere* 预见，与 *prudent*、*providence* 同源）；**-ent** 为形容词后缀。本义为“不明智的、不谨慎的”。 中文释义：adj. 不明智的；不谨慎的；轻率的 · 音标：/ɪmˈpɹudənt/ · 音频：audio/imprudent.mp3"
+  },
+  {
+    word: "jovial",
+    examples: [
+      "The jovial host made everyone feel welcome.",
+      "His jovial laugh filled the room.",
+      "She was in a jovial mood after hearing the good news.",
+      "The jovial old man told stories to the children.",
+      "Despite the rain, the crowd remained jovial."
+    ],
+    etymology: "**jovi-** 来自拉丁语 *Jovis*，是 *Jupiter*（朱庇特，罗马神话中的主神）的属格形式，占星学中认为受木星影响的人天性欢乐；**-al** 为形容词后缀。本义为“受木星影响的”，引申为“快活的、愉快的”。 中文释义：adj. 快活的；愉快的；和蔼的 · 音标：/ˈd͡ʒəʊ.vɪ.əl/ · 音频：audio/jovial.mp3"
+  },
+  {
+    word: "maladroit",
+    examples: [
+      "His maladroit handling of the situation made things worse.",
+      "She made a maladroit attempt to apologize.",
+      "The maladroit waiter spilled wine on the guest.",
+      "His maladroit remarks offended everyone at the table.",
+      "The maladroit negotiation led to a breakdown in talks."
+    ],
+    etymology: "**mal-** 来自法语 *mal*，意为“坏的、不好的”（最终源自拉丁语 *malus*）；**adroit** 来自法语 *à droit*，意为“正确地、灵巧地”（*à* 到 + *droit* 右、正确）。本义为“不灵巧的、笨拙的”，引申为“处理不当的”。 中文释义：adj. 笨拙的；不灵巧的；处理不当的 · 音标：/ˌmæl.əˈdɹɔɪt/ · 音频：audio/maladroit.mp3"
+  },
+  {
+    word: "maverick",
+    examples: [
+      "The senator was a maverick who often voted against his own party.",
+      "She was a maverick in the field, challenging established theories.",
+      "The maverick artist refused to follow any trend.",
+      "He was considered a maverick for his unconventional methods.",
+      "The company's maverick CEO made bold decisions."
+    ],
+    etymology: "**maverick** 来自美国德克萨斯州牧场主 Samuel A. Maverick 的姓氏。他拒绝给自己的牛打烙印，因此“maverick”原指“未打烙印的小牛”，后引申为“不随波逐流的人、特立独行者”。 中文释义：n. 特立独行者；持异见者 adj. 特立独行的 · 音标：/ˈmævəɹɪk/ · 音频：audio/maverick.mp3"
+  },
+  {
+    word: "mendacity",
+    examples: [
+      "The politician's mendacity was exposed by the press.",
+      "She was disgusted by his constant mendacity.",
+      "The novel explores the mendacity of the ruling class.",
+      "His mendacity made it impossible to trust anything he said.",
+      "The investigation revealed a pattern of mendacity."
+    ],
+    etymology: "**mendac-** 来自拉丁语 *mendax*（属格 *mendacis*），意为“说谎的”，源自 *mendum*（缺陷、错误）；**-ity** 为名词后缀。本义为“说谎的习性”，即“虚假、谎言”。 中文释义：n. 谎言；虚假；说谎 · 音标：/mɛnˈdæsəti/ · 音频：audio/mendacity.mp3"
+  },
+  {
+    word: "misconstrue",
+    examples: [
+      "She misconstrued his silence as agreement.",
+      "The remark was misconstrued as an insult.",
+      "Don't misconstrue my meaning; I meant no harm.",
+      "His actions were misconstrued by the media.",
+      "The passage is easy to misconstrue without context."
+    ],
+    etymology: "**mis-** 来自古英语 *mis-*，意为“错误地、坏地”；**construe** 来自拉丁语 *construere*，意为“构建、解释”（*com-* 一起 + *struere* 堆叠，与 *construct*、*construe* 同源）。本义为“错误地解释”，即“误解”。 中文释义：v. 误解；曲解；错误地解释 · 音标：/mɪskənˈstɹuː/ · 音频：audio/misconstrue.mp3"
+  },
+  {
+    word: "mundane",
+    examples: [
+      "The job involves mostly mundane tasks like filing and copying.",
+      "She longed for adventure beyond her mundane life.",
+      "The film rises above its mundane setting.",
+      "He talked about mundane things like the weather.",
+      "The novel finds meaning in mundane details."
+    ],
+    etymology: "**mund-** 来自拉丁语 *mundus*，意为“世界”（与 *mundane*、*mondial* 同源）；**-ane** 为形容词后缀。本义为“属于世俗世界的”，与“精神、宗教”相对，引申为“平凡的、乏味的”。 中文释义：adj. 平凡的；乏味的；世俗的 · 音标：/mʌnˈdeɪn/ · 音频：audio/mundane.mp3"
+  },
+  {
+    word: "nonplussed",
+    examples: [
+      "She was nonplussed by his strange question.",
+      "The audience sat nonplussed after the confusing speech.",
+      "He looked nonplussed when asked to explain his actions.",
+      "I was nonplussed by the sudden change in plans.",
+      "The team was nonplussed by the unexpected defeat."
+    ],
+    etymology: "**non-** 来自拉丁语 *non*，意为“不”；**plus** 来自拉丁语 *plus*，意为“更多”。*nonplus* 原指“不能再多说、无话可说”的状态（*non plus ultra* 意为“没有更远的地方”）。本义为“无法再前进的、不知所措的”。 中文释义：adj. 困惑的；不知所措的 · 音标：/nɒnˈplʌst/ · 音频：audio/nonplussed.mp3"
+  },
+  {
+    word: "nuance",
+    examples: [
+      "The translation failed to capture the nuance of the original.",
+      "She appreciated the subtle nuances of his argument.",
+      "There is a nuance in his tone that suggests doubt.",
+      "The policy must account for local nuances.",
+      "His performance captured every nuance of the character."
+    ],
+    etymology: "**nu-** 来自拉丁语 *nubes*，意为“云”（与 *nuance* 原义“云彩的明暗变化”同源）；**-ance** 为名词后缀。本义为“云彩的细微明暗变化”，引申为“细微差别、微妙之处”。 中文释义：n. 细微差别；微妙之处 · 音标：/ˈnjuː.ɑːns/ · 音频：audio/nuance.mp3"
+  },
+  {
+    word: "opulence",
+    examples: [
+      "The palace was known for its opulence.",
+      "The wedding displayed an opulence that embarrassed the guests.",
+      "The opulence of the neighborhood contrasted with the poverty nearby.",
+      "He enjoyed the opulence of first-class travel.",
+      "The museum showcases the opulence of the ancient empire."
+    ],
+    etymology: "**opul-** 来自拉丁语 *opulentia*，意为“财富、富裕”，源自 *ops*（资源、财富，与 *opulent* 同源）；**-ence** 为名词后缀。本义为“资源丰富、富裕”。 中文释义：n. 富裕；奢华；丰饶 · 音标：/ˈɒp.jʊl.əns/ · 音频：audio/opulence.wav"
+  },
+  {
+    word: "pejorative",
+    examples: [
+      "The term is often used in a pejorative sense.",
+      "His pejorative comments about her work offended everyone.",
+      "The word has acquired a pejorative connotation over time.",
+      "She objected to the pejorative label.",
+      "The article avoided pejorative language."
+    ],
+    etymology: "**pejor-** 来自拉丁语 *pejor*，意为“更坏的”（*malus* 的比较级）；**-ative** 为形容词后缀。本义为“使变坏的、带有贬义的”。 中文释义：adj. 贬义的；轻蔑的 n. 贬义词 · 音标：/pɪˈd͡ʒɒɹətɪv/ · 音频：audio/pejorative.mp3"
+  },
+  {
+    word: "polemic",
+    examples: [
+      "The book is a polemic against modern education.",
+      "His speech was a polemic rather than a balanced analysis.",
+      "The two scholars engaged in a heated polemic.",
+      "The article provoked a polemic in the academic community.",
+      "She wrote a polemic defending free speech."
+    ],
+    etymology: "**polem-** 来自希腊语 *polemos*，意为“战争、争斗”（与 *polemic*、*polemical* 同源）；**-ic** 为名词和形容词后缀。本义为“论战、争论”，引申为“激烈的辩论文章或言论”。 中文释义：n. 论战；辩论文章 adj. 争论的 · 音标：/pəˈlɛmɪk/ · 音频：audio/polemic.mp3"
+  },
+  {
+    word: "posit",
+    examples: [
+      "The theory posits that all matter is made of atoms.",
+      "She posited a connection between the two events.",
+      "The philosopher posited the existence of a higher reality.",
+      "He posited that the market would recover within a year.",
+      "The report posits several explanations for the phenomenon."
+    ],
+    etymology: "**posit** 来自拉丁语 *positus*，是 *ponere*（放置，与 *position*、*positive* 同源）的过去分词。本义为“放置、设定”，引申为“假定、断定”。 中文释义：v. 假定；断定；提出（作为前提） · 音标：/ˈpɒzɪt/ · 音频：audio/posit.mp3"
+  },
+  {
+    word: "rebuke",
+    examples: [
+      "The coach rebuked the players for their lack of effort.",
+      "She was rebuked by her boss for arriving late.",
+      "He rebuked his son for lying.",
+      "The committee rebuked the company for its safety record.",
+      "His rebuke was sharp but fair."
+    ],
+    etymology: "**re-** 来自拉丁语 *re-*，意为“回、再”；**buke** 来自古法语 *bucher*，意为“砍、劈”，最终源自拉丁语 *buccare*。本义为“砍回去、打回去”，引申为“严厉斥责、谴责”。 中文释义：v./n. 斥责；谴责；指责 · 音标：/ɹiˈbjuːk/ · 音频：audio/rebuke.mp3"
+  },
+  {
+    word: "reproach",
+    examples: [
+      "She reproached him for forgetting her birthday.",
+      "His behavior brought reproach on the entire family.",
+      "The report reproached the government for its slow response.",
+      "He felt a deep sense of reproach for his past actions.",
+      "She gave him a look of reproach."
+    ],
+    etymology: "**re-** 来自拉丁语 *re-*，意为“回、向后”；**proach** 来自古法语 *prochier*，意为“接近、指责”，最终源自拉丁语 *prope*（近）。本义为“靠近并指责”，引申为“责备、谴责”。 中文释义：v./n. 责备；谴责；耻辱 · 音标：/ɹɪˈpɹəʊtʃ/ · 音频：audio/reproach.mp3"
+  },
+  {
+    word: "specious",
+    examples: [
+      "The specious argument sounded convincing but was flawed.",
+      "His specious reasoning misled the audience.",
+      "The offer seemed specious and too good to be true.",
+      "The lawyer's specious claims were rejected by the judge.",
+      "She saw through the specious promises of the salesman."
+    ],
+    etymology: "**speci-** 来自拉丁语 *speciosus*，意为“好看的、体面的”，源自 *species*（外观、样子，与 *species*、*specious* 同源）；**-ous** 为形容词后缀。本义为“外表好看的”，引申为“似是而非的、华而不实的”。 中文释义：adj. 似是而非的；华而不实的；貌似有理的 · 音标：/ˈspiːʃəs/ · 音频：audio/specious.mp3"
+  },
+  {
+    word: "stringent",
+    examples: [
+      "The hospital has stringent hygiene rules.",
+      "Stringent safety standards must be met before the product can be sold.",
+      "The government imposed stringent controls on imports.",
+      "She was subjected to stringent questioning by the police.",
+      "Stringent budgeting helped the company survive the crisis."
+    ],
+    etymology: "**string-** 来自拉丁语 *stringere*，意为“拉紧、绑紧”（与 *strict*、*stringent* 同源）；**-ent** 为形容词后缀。本义为“拉紧的”，引申为“严格的、苛刻的”。 中文释义：adj. 严格的；苛刻的；紧缩的 · 音标：/ˈstɹɪn.d͡ʒənt/ · 音频：audio/stringent.mp3"
+  },
+  {
+    word: "sullen",
+    examples: [
+      "The sullen boy refused to speak to anyone.",
+      "She gave a sullen reply and turned away.",
+      "The sullen sky threatened rain.",
+      "He was sullen after being criticized.",
+      "The sullen atmosphere in the room made everyone uncomfortable."
+    ],
+    etymology: "**sullen** 来自古法语 *solen*，意为“孤独的、悲伤的”，可能与拉丁语 *solus*（孤独的）有关。本义为“孤独的、悲伤的”，引申为“闷闷不乐的、阴沉的”。 中文释义：adj. 闷闷不乐的；阴沉的；愠怒的 · 音标：/ˈsʌlən/ · 音频：audio/sullen.mp3"
+  },
+  {
+    word: "timorous",
+    examples: [
+      "The timorous child clung to her mother's hand.",
+      "He was too timorous to speak up in meetings.",
+      "A timorous knock came at the door.",
+      "She gave a timorous smile and stepped back.",
+      "His timorous nature made him avoid confrontation."
+    ],
+    etymology: "**timor-** 来自拉丁语 *timor*，意为“恐惧”（与 *timid*、*timorous* 同源）；**-ous** 为形容词后缀。本义为“充满恐惧的”，即“胆小的、羞怯的”。 中文释义：adj. 胆小的；羞怯的；畏缩的 · 音标：/ˈtɪməɹəs/ · 音频：audio/timorous.mp3"
+  },
+  {
+    word: "transient",
+    examples: [
+      "The city has a large transient population of workers.",
+      "Happiness is often transient.",
+      "The pain was transient and disappeared within hours.",
+      "A transient rainbow appeared after the storm.",
+      "He held a series of transient jobs before settling down."
+    ],
+    etymology: "**trans-** 来自拉丁语 *trans-*，意为“穿过、越过”；**i-** 来自拉丁语 *ire*，意为“去、走”（与 *transit*、*transition* 同源）；**-ent** 为形容词后缀。本义为“经过的、短暂的”。 中文释义：adj. 短暂的；转瞬即逝的；流动的 n. 流动人员 · 音标：/ˈtɹan.zi.ənt/ · 音频：audio/transient.mp3"
+  },
+  {
+    word: "truncate",
+    examples: [
+      "The editor truncated the article to fit the page.",
+      "He truncated his speech when he saw the time.",
+      "The program truncated the file name to eight characters.",
+      "The statue's arm had been truncated by time.",
+      "She truncated the quote without changing its meaning."
+    ],
+    etymology: "**trunc-** 来自拉丁语 *truncare*，意为“砍断、截去”，源自 *truncus*（树干、躯干，与 *trunk* 同源）；**-ate** 为动词后缀。本义为“砍去枝干”，引申为“截短、删节”。 中文释义：v. 截短；删节；截断 · 音标：/tɹʌŋˈkeɪt/ · 音频：audio/truncate.wav"
   }
 ];
